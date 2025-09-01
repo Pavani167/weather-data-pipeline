@@ -185,3 +185,4 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 - OpenWeatherMap for providing weather data API
 - MySQL for robust database storage
 - Python community for excellent libraries
+# weather-data-pipeline
