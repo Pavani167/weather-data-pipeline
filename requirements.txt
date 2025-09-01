@@ -1,0 +1,36 @@
+# Core dependencies
+requests==2.31.0
+mysql-connector-python==8.1.0
+python-dotenv==1.0.0
+pandas==2.0.3
+numpy==1.24.3
+
+# Data validation and schema
+pydantic==2.3.0
+jsonschema==4.19.0
+
+# Logging and monitoring
+structlog==23.1.0
+
+# Data visualization
+matplotlib==3.7.2
+seaborn==0.12.2
+plotly==5.15.0
+
+# Scheduling and automation
+schedule==1.2.0
+APScheduler==3.10.4
+
+# Testing
+pytest==7.4.0
+pytest-cov==4.1.0
+pytest-mock==3.11.1
+
+# Development tools
+black==23.7.0
+flake8==6.0.0
+mypy==1.5.1
+
+# Optional: Airflow for advanced scheduling
+# apache-airflow==2.7.0
+# apache-airflow-providers-mysql==5.2.1
